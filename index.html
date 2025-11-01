@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>assignment #7 — jquery </title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 15px; }
+    section { border: 1px solid #ccc; padding: 10px; border-radius: 8px; margin: 10px 0; }
+    button { margin: 4px 5px 0 0; }
+    img { width: 250px; height: auto; border-radius: 6px; margin-top: 5px; }
+    #panel { display: none; background: #f8f8f8; padding: 8px; border-radius: 6px; margin-top: 5px; }
+    #box { width: 60px; height: 60px; background: #999; position: relative; border-radius: 6px; }
+    .head { background: #eee; padding: 6px; margin-top: 6px; cursor: pointer; border-radius: 6px; }
+    .body { display: none; padding: 6px; }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1>assignment #7 — jquery</h1>
+    <p class="meta">student: <b>Askar Aisha</b> • group: <b>MT-2403</b></p>
+    <button id="checkJQ" class="btn">check jquery (task 0)</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>task 1 selectors & css</h2>
+      <p id="idPar">selected by <b>id</b></p>
+      <p class="clsPar">selected by <b>class</b></p>
+      <p>selected by tag <code>&lt;p&gt;</code></p>
+      <div class="row">
+        <button id="textBtn" class="btn">.text() / .html()</button>
+        <button id="cssBtn" class="btn">.css()</button>
+        <button id="resetBtn" class="btn ghost">reset</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2>tasks 2–4 effects</h2>
+
+      <div class="block">
+        <h3>task 2 visibility</h3>
+        <p id="visPar">you can hide or show this text.</p>
+        <div class="row">
+          <button id="hideBtn" class="btn">hide</button>
+          <button id="showBtn" class="btn">show</button>
+          <button id="toggleBtn" class="btn ghost">toggle</button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>task 3 fade</h3>
+        <img id="fadeImg" class="photo" src="Kuzpxirh414GPmJd.jpeg" alt="sample">
+        <div class="row">
+          <button id="fadeIn" class="btn">fade in</button>
+          <button id="fadeOut" class="btn">fade out</button>
+          <button id="fadeToggle" class="btn ghost">fade toggle</button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>task 4  slide</h3>
+        <button id="panelBtn" class="btn">slide toggle</button>
+        <div id="panel" class="panel">
+          <p>i’m a collapsible panel (slide animations).</p>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>tasks 5–7 — dom / attrs / form</h2>
+
+      <div class="grid">
+        <div class="col">
+          <h3>task 5  add and remove</h3>
+          <ul id="list" class="list">
+            <li>item 1</li>
+            <li>item 2</li>
+          </ul>
+          <div class="row">
+            <button id="append" class="btn">append</button>
+            <button id="prepend" class="btn">prepend</button>
+            <button id="remove" class="btn ghost">remove last</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <h3>task 6 modifying attributes</h3>
+          <img id="photo" class="photo" src="new_project_88__2_1.webp" alt="photo">
+          <div class="row">
+            <button id="img1" class="btn">src → one</button>
+            <button id="img2" class="btn">src → two</button>
+          </div>
+
+          <p class="links">
+            <a id="link" href="https://www.pinterest.com" target="_blank">pinterest</a> •
+            <a id="yt" href="https://www.youtube.com" target="_blank">youtube</a>
+          </p>
+          <div class="row">
+            <button id="toDocs" class="btn">link → pinterest</button>
+            <button id="toW3" class="btn ghost">link → youtube</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <h3>task 7 form interaction</h3>
+          <label>name</label>
+          <input id="name" type="text" placeholder="type your name" />
+          <label>email</label>
+          <input id="email" type="email" placeholder="type your email" />
+          <p class="muted">live preview: <b id="liveName"></b> — <b id="liveEmail"></b></p>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>tasks 8–10  animations</h2>
+      <div class="row">
+        <div id="box" class="box"></div>
+      </div>
+      <div class="row">
+        <button id="anim" class="btn">basic animate</button>
+        <button id="seq" class="btn">sequential</button>
+        <button id="combo" class="btn ghost">combined</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>task 11 mini project </h2>
+      <div class="head">section one</div>
+      <div class="body">content one</div>
+
+      <div class="head">section two</div>
+      <div class="body">content two</div>
+
+      <div class="head">section three</div>
+      <div class="body">content three</div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="meta">assignment 7</p>
+  </footer>
+</body>
+</html>
